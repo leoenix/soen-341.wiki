@@ -6,9 +6,6 @@ Discussed various options for building the frontend and backend. Settled on:
 
 **Backend**: SpringBoot 
 
-- 
-- 
-- 
-* eqwee
-* waddsad
-Created the repo, added everyone as contributors and set up a branch rule to require review before merging into master.
+- Created the github repo
+- Added everyone as contributors
+- Set up a branch rule to require review before merging into master
