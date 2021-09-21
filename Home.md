@@ -1,4 +1,4 @@
-## Meeting on September 9th 2021
+## Meeting on September 21st 2021
 
 Discussed various options for building the frontend and backend. Settled on:
 
