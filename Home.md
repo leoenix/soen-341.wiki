@@ -2,7 +2,7 @@
 
 Discussed various options for building the frontend and backend. Settled on:
 
-**Frontend**: CreateApp react
+**Frontend**: CreateApp react \n
 **Backend**: SpringBoot 
 
 Created the repo, added everyone as contributors and set up a branch rule to require review before merging into master.
