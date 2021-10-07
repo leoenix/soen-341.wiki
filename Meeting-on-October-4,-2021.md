@@ -5,3 +5,5 @@ All the stories were put in a google Drive. We discussed how difficult each stor
 Then divided the story between each other, usually simply by volunteering when we would reach a story.
 
 Each of us is to calculate their number of story points after the meeting and changes will be made if necessary to ensure a close equal amount of contribution from each team member.
+
+We also agreed on a weekly meeting on Tuesday, 2pm.
