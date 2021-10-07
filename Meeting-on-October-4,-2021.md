@@ -6,4 +6,4 @@ Then divided the story between each other, usually simply by volunteering when w
 
 Each of us is to calculate their number of story points after the meeting and changes will be made if necessary to ensure a close equal amount of contribution from each team member.
 
-We also agreed on a weekly meeting on Tuesday, 2pm.
+We also agreed on a weekly meeting every Tuesday, 2pm.
