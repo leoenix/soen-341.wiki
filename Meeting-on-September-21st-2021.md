@@ -1,5 +1,3 @@
-## Meeting on September 21st 2021
-
 Meeting Duration: 30 minutes
 
 Discussed various options for building the frontend and backend. Settled on:
