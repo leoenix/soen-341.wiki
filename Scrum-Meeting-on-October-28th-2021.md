@@ -1,6 +1,6 @@
 Duration: 30 mins
 
-Went over the functionality we've implemented up to this point, tested the system to make sure our sprint 2 objectives were fully met based on the following core features:
+**1)** Went over the functionality we've implemented up to this point, tested the system to make sure our sprint 2 objectives were fully met based on the following core features:
 
 ## Core Features :point_down:	
 :one: &nbsp; Account Creation and Log in :green_circle:	<br> 
@@ -11,3 +11,5 @@ Went over the functionality we've implemented up to this point, tested the syste
 Completed: :green_circle:	<br>
 In Progress (Almost Done): :yellow_circle:    <br>
 To Be Carried Out: :red_circle: <br>
+
+**2) ** Start an issue for each subtask of each user story related to Sprint 3 + Create a milestone for Sprint 3
