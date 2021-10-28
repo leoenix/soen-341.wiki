@@ -9,5 +9,5 @@ Went over the functionality we've implemented up to this point, tested the syste
 :four: &nbsp; Add Comment Sections Under Both Questions And Answers (W/ Voting Functionality) :red_circle: <br>
 
 Completed: :green_circle:	<br>
-In Progress: :yellow_circle:    <br>
+In Progress (Almost Done): :yellow_circle:    <br>
 To Be Carried Out: :red_circle: <br>
