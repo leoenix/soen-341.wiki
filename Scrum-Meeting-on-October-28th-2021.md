@@ -12,4 +12,4 @@ Completed: :green_circle:	<br>
 In Progress (Almost Done): :yellow_circle:    <br>
 To Be Carried Out: :red_circle: <br>
 
-**2) ** Start an issue for each subtask of each user story related to Sprint 3 + Create a milestone for Sprint 3
+**2)** Start an issue for each subtask of each user story related to Sprint 3 + Create a milestone for Sprint 3
