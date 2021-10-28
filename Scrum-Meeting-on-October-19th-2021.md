@@ -1,6 +1,6 @@
 Duration: 30 mins
 
-Changed our "extra" 4th core feature. 
+Changed the 4th core feature we previously decided to go with to a more manageable one.
 
 ## Core Features :point_down:	
 :one: &nbsp; Account Creation and Log in :computer: <br>
